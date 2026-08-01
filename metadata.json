@@ -1,0 +1,6 @@
+{
+  "name": "Perfect AutoCAD Academy",
+  "description": "Professional 2D AutoCAD drafting, EDM Wire Cut machine operation, and CNC Wire Cut programming.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
